@@ -1,0 +1,7 @@
+SelectedColor=180,180,30,80
+NormalColor=0,0,0,0
+HoverColor=140,255,80,150
+FontSelectedColor=255,255,240,220
+FontNormalColor=255,220,220,220
+FontHoverColor=255,255,160,200
+FontSelectHoverColor=255,240,210,200
